@@ -1,0 +1,57 @@
+{
+  "name": "dsh-sound-notify",
+  "version": "0.1.0",
+  "description": "DSH web plugin: play a chime when a turn completes or your input (approval / question / plan review) is needed — foreground or background.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "platform": "web"
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.1"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "notification",
+    "sound",
+    "chime"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vuitier/dsh-sound-notify.git"
+  },
+  "homepage": "https://github.com/Vuitier/dsh-sound-notify#readme",
+  "bugs": "https://github.com/Vuitier/dsh-sound-notify/issues",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "sounds",
+    "scripts",
+    "README.md"
+  ],
+  "license": "MIT",
+  "author": "Vuitier"
+}

@@ -1,0 +1,8 @@
+# dsh-sound-notify bundle patch
+#
+# 与 dsh-better-sidebar 相同的官方安装通道：`dsh plugin --profile <name> add`
+# 会把本包追加进 dsh.profile.bundles，profile 启动时合并本 patch ——
+# 一条 insert 行完成挂载，无需手改 profile 文件。
+- insert:
+    - id: sound-notify
+      name: 'dsh-sound-notify'
