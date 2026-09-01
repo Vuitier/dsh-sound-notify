@@ -1,6 +1,6 @@
 {
   "name": "dsh-sound-notify",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DSH web plugin: play a chime when a turn completes or your input (approval / question / plan review) is needed — foreground or background.",
   "type": "module",
   "main": "lib/index.js",
